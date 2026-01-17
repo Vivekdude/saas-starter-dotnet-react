@@ -1,0 +1,45 @@
+# Backend
+backend/**/bin/
+backend/**/obj/
+backend/**/.vs/
+backend/**/*.user
+backend/**/*.userosscache
+backend/**/*.suo
+backend/**/.idea/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+*.env.local
+appsettings.*.local.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Build outputs
+[Bb]uild/
+[Oo]utput/
+
+# Test results
+TestResults/
+coverage/
+
+# Docker
+.docker/
